@@ -1,8 +1,8 @@
 ## SIS
-![SIS screenshot](assets/SIS.png)
+![SIS screenshot](https://raw.githubusercontent.com/Apexal/orca/master/assets/SIS.png)
 
 ## Catalog
 [coming soon]
 
 ## Registrar
-![registrar screenshot](assets/registrar.png)
+![registrar screenshot](https://raw.githubusercontent.com/Apexal/orca/master/assets/registrar.png)
